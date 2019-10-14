@@ -27,11 +27,36 @@ npm install
 For the frontend server, remember to change the link to the backend server in the api-service.ts file.
 To run the frontend server switch to the frontend folder and use this command:
 ```
+cd frontend
 ng serve
 ```
 To run the backend server switch to the backend folder and use this command:
 ```
+cd backend
 npm start
 ```
 
-CAUTION: Currently the our test database is connected so if you want to use your own database more info will be provided soon.
+Change the environment variables for the backend in the `.env` file.
+Change the environment variables for the frontend in the `constants.ts` file
+
+## Database
+Seed-Test uses a MongoDB. You can either create your own locally or in the cloud.
+For installation details check out our Check out the [Database Tutorial](https://github.com/adessoCucumber/Cucumber/wiki/Database)
+
+Once you set up the database, insert the uri into the mongodatabase.js file in the backend folder.
+Save it!
+
+Then you can set up the database through this command:
+```
+npm run database
+```
+This command creates the collections 'Stories' and 'stepDefinitions' and inserts the current stepDefinitions into the collection.
+The Stories collection can stay empty. It will be automatically filled while accessing the web-app.
+
+### License
+
+Copyright (c) 2018 Adesso AG Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
