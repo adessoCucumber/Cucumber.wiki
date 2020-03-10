@@ -34,11 +34,11 @@ Then create and assign a label named "story" to your issues, that you want to wr
 Creating/Editing/Deleting scenarios
 ==========================================
 
-After completely configurating your issues, you can create scenarios in the Seed-Test-App. Therefor you can unfold a list of scenarios for each story on the left side. If there's no existing scenario, you can create a new one using the "+"-Button. After you created a scenario, you can select it in the list appearing beneath the previously mentioned button. However, before you can edit this scenario, you have to activate the Edit-Mode by pressing the "Unlock"-Button.
+After completely configurating your issues, you can create scenarios in the Seed-Test-App. Therefor you can unfold a list of scenarios for each story on the left side. If there's no existing scenario, you can create a new one using the "+"-Button. After you created a scenario, you can select it in the list appearing beneath the previously mentioned button.
 
 ![Imgur](https://i.imgur.com/bEDLQqj.png)
 
-After you activated the Edit-Mode, you can delete scenarios, edit their title ("Pen"-Button next to the scenarios name), change the background of the story (-> explanation in chapter "Advanced") and most important: edit/fill the Given/When/Then-Elements. Each Given/When/Then-Element has multiple options to configure it. You can find them by clicking the "+"-Button on the far right side of each element. As soon as you click the button, a small window appear beneath the button, which provides you with different selection options.
+You can delete scenarios, edit their title ("Pen"-Button next to the scenarios name), change the background of the story (-> explanation in chapter "Advanced") and most important: edit/fill the Given/When/Then-Elements. Each Given/When/Then-Element has multiple options to configure it. You can find them by clicking the "+"-Button on the far right side of each element. As soon as you click the button, a small window appear beneath the button, which provides you with different selection options.
 
 The following list is supposed to give you explanations of the individual elements, a list of all the selection options and examples on how they look like:
 
@@ -70,7 +70,7 @@ The following list is supposed to give you explanations of the individual elemen
 
 ![Imgur](https://i.imgur.com/FuNOyP3.png)
 
-As soon as you have created the elements and correctly filled in the information needed, you can click the "Lock"-Button again to leave the Edit-Mode and save your changes.
+As soon as you have created the elements and correctly filled in the information needed, you can click the "Save"-Button again to save your changes.
 
 Performing tests and storing test data
 ===============================================
