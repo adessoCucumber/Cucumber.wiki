@@ -11,4 +11,4 @@ Click on _Network Access_ in the left side bar and add your ip address of your s
 Go back to your clusters.
 Click on _connect _to create your database user.
 And click on _Connect your Application_ use the node.js driver on Version 3.0
-and copy the uri into the mongodatabase.js file.
+and copy the uri into the .env file as DATABASE_URI variable.
