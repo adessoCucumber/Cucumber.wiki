@@ -47,14 +47,11 @@ CumberApp für diese Szenarios erstellen. Hierfür können Sie links für jede S
 eine Liste an Szenarios ausklappen. Falls noch kein Szenario existiert, können
 Sie mit dem „+“-Button ein neues Szenario erstellen. Nachdem Sie ein Szenario
 erstellt haben, können Sie dies aus der Liste, welche direkt unter dem zuvor
-erwähnten Button erscheint, auswählen. Bevor Sie dieses Szenario bearbeiten
-können müssen Sie jedoch den Bearbeitungsmodus aktivieren, wofür Sie den „Lock“-
-bzw. „Unlock“-Button klicken müssen.
+erwähnten Button erscheint, auswählen.
 
 ![Imgur](https://i.imgur.com/bEDLQqj.png)
 
-Nachdem Sie den Bearbeitungsmodus aktiviert haben, können Sie das Szenario
-löschen, den Titel des Szenarios bearbeiten („Pen“-Button neben dem
+Nun können Sie das Szenario löschen, den Titel des Szenarios bearbeiten („Pen“-Button neben dem
 Szenarionamen), den Background des Szenarios festlegen (-\> Erklärung in Kapitel
 „Advanced“) und die Given/When/Then-Elemente ausfüllen bzw. bearbeiten. Für
 jedes der Given/When/Then-Elemente haben Sie unterschiedliche Möglichkeiten
@@ -94,7 +91,7 @@ Auflistung und einzelne Beispiele zu deren Auswahlmöglichkeiten:
 
 ![Imgur](https://i.imgur.com/FuNOyP3.png)
 
-Sobald Sie alle Elemente erstellt und korrekt ausgefüllt haben, können Sie mit dem zuvor erwähnten „Lock“- bzw. „Unlock“-Button den Bearbeitungsmodus wieder verlassen und damit ihr Änderungen speichern.
+Sobald Sie alle Elemente erstellt und korrekt ausgefüllt haben, können Sie mit dem „Save“-Button ihre Änderungen speichern.
 
 Durchführen von Test und Abspeichern der Testdaten
 ==================================================
